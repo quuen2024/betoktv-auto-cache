@@ -1,23 +1,39 @@
 
 {
-  "name": "Betok TV Media Cache",
+  "name": "Betok TV Auto Cache",
+  "version": 1,
+  "package": "id.betoktv.id",
   "cache_enabled": true,
   "cache_size": 1073741824,
+  "cache_mode": "automatic",
   "media": [
     {
-      "name": "IPTV 1",
+      "id": "sporty_news",
+      "name": "News Sport",
       "type": "m3u8",
-      "url": "https://raw.githubusercontent.com/quuen2024/sporty/refs/heads/queen/newslive.m3u8"
-    },
+      "url": "https://raw.githubusercontent.com/quuen2024/sporty/refs/heads/queen/newslive.m3u8",
+      "enabled": true,
+      "auto_cache": true
+    }
+  ]
+}
+
+
+{
+  "name": "Betok TV Auto Cache",
+  "version": 1,
+  "package": "id.betoktv.id",
+  "cache_enabled": true,
+  "cache_size": 1073741824,
+  "cache_mode": "automatic",
+  "media": [
     {
-      "name": "Audio 1",
-      "type": "mp3",
-      "url": "https://example.com/audio.mp3"
-    },
-    {
-      "name": "IPTV 2",
+      "id": "sporty_news",
+      "name": "News Sport",
       "type": "m3u8",
-      "url": "https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnmlelztcgdwMLEZrcscWsjU"
+      "url": "https://raw.githubusercontent.com/quuen2024/sporty/refs/heads/queen/newssport.m3u8",
+      "enabled": true,
+      "auto_cache": true
     }
   ]
 }
