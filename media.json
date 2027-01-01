@@ -9,23 +9,12 @@
   "media": [
     {
       "id": "live_news",
-      "name": "News live",
+      "name": "News Live",
       "type": "m3u8",
       "url": "https://raw.githubusercontent.com/quuen2024/sporty/refs/heads/queen/newslive.m3u8",
       "enabled": true,
       "auto_cache": true
-    }
-  ]
-}
-
-{
-  "name": "Betok TV Auto Cache",
-  "version": 1,
-  "package": "id.betoktv.id",
-  "cache_enabled": true,
-  "cache_size": 1073741824,
-  "cache_mode": "automatic",
-  "media": [
+    },
     {
       "id": "sporty_news",
       "name": "News Sport",
