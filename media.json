@@ -8,8 +8,8 @@
   "cache_mode": "automatic",
   "media": [
     {
-      "id": "sporty_news",
-      "name": "News Sport",
+      "id": "live_news",
+      "name": "News live",
       "type": "m3u8",
       "url": "https://raw.githubusercontent.com/quuen2024/sporty/refs/heads/queen/newslive.m3u8",
       "enabled": true,
@@ -17,7 +17,6 @@
     }
   ]
 }
-
 
 {
   "name": "Betok TV Auto Cache",
